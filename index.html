@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#294b38">
+  <meta name="description" content="Matibatidos: porque cuidarte también sabe rico. Batidos naturales, cafés y mucho más.">
+  <title>Matibatidos | Porque cuidarte también sabe rico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Matibatidos, inicio">
+      <span class="brand-mark">M</span><span><strong>Matibatidos</strong><small>porque cuidarte también sabe rico</small></span>
+    </a>
+    <div class="top-actions">
+      <button class="icon-btn" id="menuToggle" aria-label="Abrir menú">☰</button>
+      <button class="icon-btn cart-top" id="openCart" aria-label="Abrir carrito">🛒<b id="topCount">0</b></button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#inicio">Inicio</a><a href="#categorias">Categorías</a><a href="#productos">Nuestro menú</a>
+    <a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">FRESCO · NATURAL · DELICIOSO</span>
+        <h1>Matibatidos</h1>
+        <p class="slogan">porque cuidarte también sabe rico</p>
+        <div class="benefits"><span>✿ Ingredientes naturales</span><span>♡ Hecho con cariño</span></div>
+        <a class="primary-link" href="#productos">Descubre el menú <span>→</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Batidos naturales de frutas">
+        <div class="fruit fruit-one"></div><div class="fruit fruit-two"></div><div class="fruit fruit-three"></div>
+        <div class="glass glass-pink"><i></i></div><div class="glass glass-yellow"><i></i></div><div class="glass glass-green"><i></i></div>
+        <span class="leaf leaf-a">✦</span><span class="leaf leaf-b">✿</span>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categorias">
+      <div class="section-heading"><div><span class="eyebrow">PARA CADA ANTOJO</span><h2>Nuestro Menú</h2></div><p>Elige tu favorito</p></div>
+      <div class="category-grid">
+        <button class="category-card active" data-category="Batidos"><span class="category-emoji">🥤</span><strong>Batidos</strong></button>
+        <button class="category-card" data-category="Cafés"><span class="category-emoji">☕</span><strong>Cafés</strong></button>
+        <button class="category-card" data-category="Limonadas"><span class="category-emoji">🍋</span><strong>Limonadas</strong></button>
+        <button class="category-card" data-category="Frappés"><span class="category-emoji">🧋</span><strong>Frappés</strong></button>
+        <button class="category-card" data-category="Aperitivos"><span class="category-emoji">🥪</span><strong>Aperitivos</strong></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="productos">
+      <div class="section-heading"><div><span class="eyebrow">PREPARADOS AL MOMENTO</span><h2 id="productsTitle">Batidos</h2></div><span class="small-note">14 oz</span></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="info-strip" id="ubicacion">
+      <div><span class="eyebrow">VISÍTANOS</span><h2>Un momento rico y natural.</h2><p>Del parque central 1 cuadra al sur.</p></div>
+      <a class="outline-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Matibatidos+Nicaragua">Cómo llegar ↗</a>
+    </section>
+    <section class="contact-section" id="contacto"><h2>¿Tienes alguna consulta?</h2><p>Estamos para atenderte.</p><a class="whatsapp-link" href="https://wa.me/50586429493" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></section>
+  </main>
+
+  <div class="cart-bar" id="cartBar" hidden><div><strong id="cartBarCount">0 productos</strong><small id="cartBarTotal">C$0.00</small></div><button id="viewCart">Ver carrito <span>→</span></button></div>
+  <nav class="bottom-nav"><a href="#inicio"><span>⌂</span>Inicio</a><a href="#productos"><span>▦</span>Menú</a><a href="#ubicacion"><span>⌖</span>Ubicación</a><a href="#contacto"><span>♡</span>Contacto</a></nav>
+
+  <dialog id="cartDialog" class="cart-dialog">
+    <div class="dialog-head"><div><span class="eyebrow">TU SELECCIÓN</span><h2>Tu carrito</h2></div><button class="close-btn" id="closeCart" aria-label="Cerrar">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-total"><span>Total</span><strong id="dialogTotal">C$0.00</strong></div>
+    <form id="checkoutForm" class="checkout-form">
+      <h3>Datos para tu pedido</h3>
+      <label>Nombre<input name="name" required maxlength="70" placeholder="Tu nombre"></label>
+      <label>Celular<input name="phone" required inputmode="tel" maxlength="20" placeholder="Tu número de celular"></label>
+      <label>Forma de entrega<select name="delivery"><option value="Recoger en el local">Recoger en el local</option><option value="Delivery (coordinar por WhatsApp)">Delivery (coordinar por WhatsApp)</option></select></label>
+      <label>Forma de pago<select name="payment"><option value="Efectivo">Efectivo</option><option value="Transferencia">Transferencia</option></select></label>
+      <label>Fecha de cumpleaños (opcional)<input name="birthday" type="date"></label>
+      <button class="checkout-btn" type="submit">Enviar pedido por WhatsApp ↗</button>
+      <p class="fine-print">Al continuar se abrirá WhatsApp con el resumen para confirmar tu pedido con Matibatidos.</p>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
