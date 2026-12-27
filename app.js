@@ -21,7 +21,7 @@ let activeCategory = "Batidos";
 
 
 function loadCatalogFromBackend(){
-  if(!CATALOG_API_URL || CATALOG_API_URL.includes("https://script.google.com/macros/s/AKfycbypR9IZwYhhH8bm2RVAqS-sA2PsTYc5OsmYpVfaod9EZpI1ngXARenfwvbCr2GksXql/exec")) return;
+  if(!CATALOG_API_URL || CATALOG_API_URL.includes("PEGA_AQUI")) return;
   const callbackName = "matibatidosCatalogCallback";
   window[callbackName] = payload => {
     try {
